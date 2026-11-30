@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'jdx/mise-action@v5.2.9'
-        - 'jdx/mr-boxington-action@v1.7.3'
+        - 'jdx/mr-boxington-action@v1.7.4'
     '.github/workflows/release-notes.yml':
         - 'actions/checkout@v7.0.1'
         - 'jdx/mise-action@v5.2.9'
@@ -27,9 +27,9 @@ dependencies:
         commit: 'sha1-236a21c3b91f5db6d4e174b348674a0f0caac06d'
         owner_id: 216188
         repo_id: 738284564
-    'jdx/mr-boxington-action@v1.7.3':
-        ref: 'v1.7.3'
-        commit: 'sha1-88acf2bb50552c7c508cbac13e5f8c576b95b1de'
+    'jdx/mr-boxington-action@v1.7.4':
+        ref: 'v1.7.4'
+        commit: 'sha1-b3ef673bd77c5426927fe8836c6185cdae04c2dd'
         owner_id: 216188
         repo_id: 1345301886
     'release-plz/git-config@v0.1.2':
