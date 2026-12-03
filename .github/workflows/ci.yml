@@ -32,7 +32,7 @@ jobs:
           install_args: rust mr-boxington jactionlint shellcheck
 
       - name: Set up build cache
-        uses: jdx/mr-boxington-action@v1.7.3
+        uses: jdx/mr-boxington-action@v1.7.4
 
       - name: Run checks
         run: mise run check
@@ -53,7 +53,7 @@ jobs:
           install_args: rust mr-boxington
 
       - name: Set up build cache
-        uses: jdx/mr-boxington-action@v1.7.3
+        uses: jdx/mr-boxington-action@v1.7.4
         with:
           working-directory: examples/helloworld
           cache-generation: example-v1
