@@ -1,7 +1,7 @@
 [tools]
 gh = "latest"
 git-cliff = "latest"
-jactionlint = "latest"
+arbitre = "latest"
 mr-boxington = "latest"
 release-plz = "latest"
 shellcheck = "latest"
