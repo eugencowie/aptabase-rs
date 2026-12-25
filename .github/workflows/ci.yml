@@ -29,7 +29,7 @@ jobs:
       - name: Install tools
         uses: jdx/mise-action@v5.2.9
         with:
-          install_args: rust mr-boxington jactionlint shellcheck
+          install_args: rust mr-boxington arbitre shellcheck
 
       - name: Set up build cache
         uses: jdx/mr-boxington-action@v1.7.4
