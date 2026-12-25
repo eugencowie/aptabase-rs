@@ -43,6 +43,13 @@ jobs:
 
       - name: Create or update release PR
         run: |
+          # release-plz bumps for any change to a packaged file, even when git-cliff skips the commit
+          next=$(git cliff --bumped-version)
+          latest=$(git describe --tags --abbrev=0 --match 'v[0-9]*')
+          if [ "$next" = "$latest" ]; then
+            echo "::notice::No changelog entries since $latest, nothing to release"
+            exit 0
+          fi
           out=$(release-plz release-pr -o json)
           pr=$(jq -r '.prs[0].number // empty' <<< "$out")
           [ -n "$pr" ] || exit 0
