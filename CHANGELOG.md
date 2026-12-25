@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1
+
+### ⚙️ Miscellaneous Tasks
+
+- Skip the release PR when there is nothing to release ([#71](https://github.com/eugencowie/aptabase-rs/pull/71))
+
 ## 0.4.0
 
 ### 🚀 Features
